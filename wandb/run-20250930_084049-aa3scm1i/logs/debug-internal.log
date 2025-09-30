@@ -1,0 +1,9 @@
+{"time":"2025-09-30T08:40:50.621044+02:00","level":"INFO","msg":"stream: starting","core version":"0.22.1"}
+{"time":"2025-09-30T08:40:51.108275+02:00","level":"INFO","msg":"stream: created new stream","id":"aa3scm1i"}
+{"time":"2025-09-30T08:40:51.108323+02:00","level":"INFO","msg":"handler: started","stream_id":"aa3scm1i"}
+{"time":"2025-09-30T08:40:51.108442+02:00","level":"INFO","msg":"stream: started","id":"aa3scm1i"}
+{"time":"2025-09-30T08:40:51.108475+02:00","level":"INFO","msg":"sender: started","stream_id":"aa3scm1i"}
+{"time":"2025-09-30T08:40:51.108442+02:00","level":"INFO","msg":"writer: started","stream_id":"aa3scm1i"}
+{"time":"2025-09-30T09:06:39.314273+02:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": read tcp 192.168.1.52:63112->35.186.228.49:443: read: operation timed out"}
+{"time":"2025-09-30T09:06:41.850342+02:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":7030}
+{"time":"2025-09-30T09:06:41.985057+02:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}

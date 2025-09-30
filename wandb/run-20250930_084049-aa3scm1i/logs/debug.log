@@ -1,0 +1,444 @@
+2025-09-30 08:40:49,960 INFO    MainThread:8850 [wandb_setup.py:_flush():81] Current SDK version is 0.22.1
+2025-09-30 08:40:49,960 INFO    MainThread:8850 [wandb_setup.py:_flush():81] Configure stats pid to 8850
+2025-09-30 08:40:49,960 INFO    MainThread:8850 [wandb_setup.py:_flush():81] Loading settings from /Users/rossellaborra/.config/wandb/settings
+2025-09-30 08:40:49,960 INFO    MainThread:8850 [wandb_setup.py:_flush():81] Loading settings from /Users/rossellaborra/Documents/TESI/SCRIPT_MODELLO_BORRA/Tesi-Borra/wandb/settings
+2025-09-30 08:40:49,960 INFO    MainThread:8850 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2025-09-30 08:40:49,960 INFO    MainThread:8850 [wandb_init.py:setup_run_log_directory():705] Logging user logs to /Users/rossellaborra/Documents/TESI/SCRIPT_MODELLO_BORRA/Tesi-Borra/wandb/run-20250930_084049-aa3scm1i/logs/debug.log
+2025-09-30 08:40:49,960 INFO    MainThread:8850 [wandb_init.py:setup_run_log_directory():706] Logging internal logs to /Users/rossellaborra/Documents/TESI/SCRIPT_MODELLO_BORRA/Tesi-Borra/wandb/run-20250930_084049-aa3scm1i/logs/debug-internal.log
+2025-09-30 08:40:49,961 INFO    MainThread:8850 [wandb_init.py:monkeypatch_ipython():624] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x13e277fd0>
+2025-09-30 08:40:49,961 INFO    MainThread:8850 [wandb_init.py:init():832] calling init triggers
+2025-09-30 08:40:49,961 INFO    MainThread:8850 [wandb_init.py:init():837] wandb.init called with sweep_config: {}
+config: {'learning_rate': 0.02, 'architecture': 'resnet50', 'dataset': 'DaVinci', 'epochs': 10, '_wandb': {}}
+2025-09-30 08:40:49,961 INFO    MainThread:8850 [wandb_init.py:init():880] starting backend
+2025-09-30 08:40:50,598 INFO    MainThread:8850 [wandb_init.py:init():883] sending inform_init request
+2025-09-30 08:40:50,619 INFO    MainThread:8850 [wandb_init.py:init():891] backend started and connected
+2025-09-30 08:40:50,622 INFO    MainThread:8850 [wandb_run.py:_label_probe_notebook():1330] probe notebook
+2025-09-30 08:40:50,653 INFO    MainThread:8850 [wandb_init.py:init():961] updated telemetry
+2025-09-30 08:40:50,684 INFO    MainThread:8850 [wandb_init.py:init():985] communicating run to backend with 90.0 second timeout
+2025-09-30 08:40:51,396 INFO    MainThread:8850 [wandb_init.py:init():1036] starting run threads in backend
+2025-09-30 08:40:51,487 INFO    MainThread:8850 [wandb_run.py:_console_start():2506] atexit reg
+2025-09-30 08:40:51,487 INFO    MainThread:8850 [wandb_run.py:_redirect():2354] redirect: wrap_raw
+2025-09-30 08:40:51,487 INFO    MainThread:8850 [wandb_run.py:_redirect():2423] Wrapping output streams.
+2025-09-30 08:40:51,487 INFO    MainThread:8850 [wandb_run.py:_redirect():2446] Redirects installed.
+2025-09-30 08:40:51,489 INFO    MainThread:8850 [wandb_init.py:init():1076] run started, returning control to user process
+2025-09-30 08:40:51,490 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:40:55,352 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:40:55,353 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:40:55,416 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:41:02,456 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:41:02,458 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:41:02,463 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:41:02,473 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:41:02,474 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:41:02,477 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:41:02,557 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:41:02,557 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:41:02,561 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:41:02,731 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:41:02,732 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:41:02,733 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:41:03,039 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:41:03,039 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:41:03,041 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:41:03,046 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:41:03,047 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:41:03,049 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:41:03,056 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:41:03,056 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:41:03,058 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:41:03,133 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:41:03,133 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:41:03,137 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:41:03,615 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:41:03,615 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:41:03,617 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:41:03,723 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:41:03,723 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:41:03,725 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:41:08,790 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:41:08,791 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:41:09,730 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:41:20,377 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:41:20,377 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:41:21,107 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:42:07,535 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:42:07,536 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:42:09,062 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:42:16,232 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:42:16,233 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:42:25,426 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:42:35,872 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:42:35,873 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:42:35,877 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:42:35,887 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:42:35,887 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:42:35,892 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:42:35,929 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:42:35,929 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:42:35,932 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:42:36,140 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:42:36,140 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:42:36,142 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:42:36,434 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:42:36,434 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:42:36,437 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:42:36,441 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:42:36,441 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:42:36,443 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:42:36,478 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:42:36,479 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:42:36,480 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:42:36,605 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:42:36,606 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:42:36,608 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:42:37,069 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:42:37,069 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:42:37,071 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:42:37,199 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:42:37,199 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:42:37,201 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:42:39,384 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:42:39,384 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:42:44,616 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:42:48,808 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:42:48,809 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:42:54,308 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:05,295 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:05,296 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:05,301 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:05,308 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:05,309 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:05,311 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:05,370 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:05,370 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:05,372 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:05,554 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:05,555 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:05,556 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:05,813 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:05,813 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:05,815 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:05,821 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:05,821 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:05,824 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:05,851 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:05,851 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:05,854 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:05,907 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:05,907 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:05,908 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:06,456 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:06,456 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:06,458 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:06,577 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:06,577 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:06,579 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:10,023 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:10,023 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:13,903 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:21,109 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:21,110 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:23,212 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:31,074 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:31,074 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:31,076 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:31,082 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:31,082 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:31,084 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:31,325 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:31,325 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:31,327 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:31,643 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:31,643 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:31,645 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:31,650 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:31,650 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:31,653 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:32,272 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:32,272 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:32,274 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:32,380 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:32,380 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:32,382 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:34,265 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:34,265 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:36,520 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:39,330 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:39,331 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:41,886 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:43:54,369 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:43:54,370 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:43:54,437 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:44:02,191 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:44:02,191 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:44:02,194 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:44:09,053 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:44:09,054 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:44:09,062 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:44:11,085 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:44:11,085 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:44:11,086 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:44:47,549 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:44:47,552 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:44:55,003 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:45:32,581 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:45:32,583 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:45:40,060 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:46:20,198 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:46:20,199 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:46:20,202 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:46:29,856 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:46:29,857 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:46:29,861 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:46:35,399 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:46:35,400 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:46:35,405 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:46:39,887 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:46:39,888 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:46:39,959 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:46:52,682 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:46:52,682 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:46:52,689 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:47:02,385 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:47:02,386 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:47:02,389 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:47:05,362 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:47:05,362 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:47:05,368 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:47:10,267 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:47:10,268 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:47:10,273 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:47:14,162 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:47:14,162 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:47:14,239 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:47:38,876 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:47:38,877 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:47:38,879 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:47:40,718 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:47:40,718 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:47:40,723 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:47:43,332 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:47:43,332 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:47:43,337 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:47:46,066 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:47:46,067 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:47:46,910 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:47:49,297 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:47:49,297 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:47:49,301 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:47:51,694 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:47:51,694 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:47:52,280 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:47:56,107 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:47:56,107 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:47:56,134 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:47:58,814 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:47:58,814 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:47:58,816 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:47:59,782 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:47:59,782 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:47:59,789 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:48:04,314 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:48:04,315 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:48:04,330 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:48:06,766 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:48:06,767 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:48:07,303 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 08:48:08,542 INFO    MainThread:8850 [jupyter.py:save_ipynb():404] [no run ID] not saving jupyter notebook
+2025-09-30 08:48:08,574 INFO    MainThread:8850 [wandb_init.py:_pre_run_cell_hook():583] [no run ID] pausing backend
+2025-09-30 08:48:08,830 INFO    MainThread:8850 [wandb_run.py:_config_callback():1392] config_cb None None {'arch': 'FPN', 'encoder_name': 'resnext50_32x4d', 'in_channels': 3, 'out_classes': 1}
+2025-09-30 09:07:12,025 INFO    wandb-AsyncioManager-main:8850 [service_client.py:_forward_responses():80] Reached EOF.
+2025-09-30 09:07:12,041 INFO    wandb-AsyncioManager-main:8850 [mailbox.py:close():137] Closing mailbox, abandoning 1 handles.
+2025-09-30 09:07:12,072 ERROR   MainThread:8850 [redirect.py:_on_write():664] [all runs] error in stderr callback
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/trainer/call.py", line 49, in _call_and_handle_interrupt
+    return trainer_fn(*args, **kwargs)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/trainer/trainer.py", line 598, in _fit_impl
+    self._run(model, ckpt_path=ckpt_path)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/trainer/trainer.py", line 1011, in _run
+    results = self._run_stage()
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/trainer/trainer.py", line 1055, in _run_stage
+    self.fit_loop.run()
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/loops/fit_loop.py", line 216, in run
+    self.advance()
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/loops/fit_loop.py", line 458, in advance
+    self.epoch_loop.run(self._data_fetcher)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/loops/training_epoch_loop.py", line 153, in run
+    self.on_advance_end(data_fetcher)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/loops/training_epoch_loop.py", line 398, in on_advance_end
+    self.val_loop.run()
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/loops/utilities.py", line 179, in _decorator
+    return loop_run(self, *args, **kwargs)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/loops/evaluation_loop.py", line 138, in run
+    batch, batch_idx, dataloader_idx = next(data_fetcher)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/loops/fetchers.py", line 134, in __next__
+    batch = super().__next__()
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/loops/fetchers.py", line 61, in __next__
+    batch = next(self.iterator)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/utilities/combined_loader.py", line 341, in __next__
+    out = next(self._iterator)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/utilities/combined_loader.py", line 142, in __next__
+    out = next(self.iterators[0])
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 734, in __next__
+    data = self._next_data()
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 790, in _next_data
+    data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 52, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 52, in <listcomp>
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "/var/folders/v3/t_5267y9757363tz7xgvbff40000gn/T/ipykernel_8850/4204494877.py", line 46, in __getitem__
+    mask = cv2.imread(self.masks_fps[i], cv2.IMREAD_GRAYSCALE)
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/lib/redirect.py", line 662, in _on_write
+    cb(written_data)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 2433, in <lambda>
+    lambda data: self._console_raw_callback("stderr", data),
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 399, in wrapper
+    return func(self, *args, **kwargs)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 457, in wrapper_fn
+    return func(self, *args, **kwargs)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 1595, in _console_raw_callback
+    self._backend.interface.publish_output_raw(name, data)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/interface/interface.py", line 802, in publish_output_raw
+    self._publish_output_raw(o)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/interface/interface_shared.py", line 37, in _publish_output_raw
+    self._publish(rec)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/interface/interface_sock.py", line 43, in _publish
+    self._asyncer.run(lambda: self._client.publish(request))
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 136, in run
+    return future.result()
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 219, in _wrap
+    return await fn()
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/asyncio/streams.py", line 371, in drain
+    await self._protocol._drain_helper()
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/asyncio/streams.py", line 167, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost
+2025-09-30 09:07:13,511 ERROR   MainThread:8850 [redirect.py:_on_write():664] [all runs] error in stderr callback
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/trainer/call.py", line 49, in _call_and_handle_interrupt
+    return trainer_fn(*args, **kwargs)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/trainer/trainer.py", line 598, in _fit_impl
+    self._run(model, ckpt_path=ckpt_path)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/trainer/trainer.py", line 1011, in _run
+    results = self._run_stage()
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/trainer/trainer.py", line 1055, in _run_stage
+    self.fit_loop.run()
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/loops/fit_loop.py", line 216, in run
+    self.advance()
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/loops/fit_loop.py", line 458, in advance
+    self.epoch_loop.run(self._data_fetcher)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/loops/training_epoch_loop.py", line 153, in run
+    self.on_advance_end(data_fetcher)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/loops/training_epoch_loop.py", line 398, in on_advance_end
+    self.val_loop.run()
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/loops/utilities.py", line 179, in _decorator
+    return loop_run(self, *args, **kwargs)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/loops/evaluation_loop.py", line 138, in run
+    batch, batch_idx, dataloader_idx = next(data_fetcher)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/loops/fetchers.py", line 134, in __next__
+    batch = super().__next__()
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/loops/fetchers.py", line 61, in __next__
+    batch = next(self.iterator)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/utilities/combined_loader.py", line 341, in __next__
+    out = next(self._iterator)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/utilities/combined_loader.py", line 142, in __next__
+    out = next(self.iterators[0])
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 734, in __next__
+    data = self._next_data()
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 790, in _next_data
+    data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 52, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 52, in <listcomp>
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "/var/folders/v3/t_5267y9757363tz7xgvbff40000gn/T/ipykernel_8850/4204494877.py", line 46, in __getitem__
+    mask = cv2.imread(self.masks_fps[i], cv2.IMREAD_GRAYSCALE)
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/IPython/core/interactiveshell.py", line 3579, in run_code
+    exec(code_obj, self.user_global_ns, self.user_ns)
+  File "/var/folders/v3/t_5267y9757363tz7xgvbff40000gn/T/ipykernel_8850/2186454646.py", line 15, in <module>
+    train_metrics = trainer.fit(
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/trainer/trainer.py", line 560, in fit
+    call._call_and_handle_interrupt(
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/pytorch_lightning/trainer/call.py", line 66, in _call_and_handle_interrupt
+    sys.exit(1)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/lib/exit_hooks.py", line 36, in exit
+    self._orig_exit(orig_code)  # type: ignore
+SystemExit: 1
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/lib/redirect.py", line 662, in _on_write
+    cb(written_data)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 2433, in <lambda>
+    lambda data: self._console_raw_callback("stderr", data),
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 399, in wrapper
+    return func(self, *args, **kwargs)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 457, in wrapper_fn
+    return func(self, *args, **kwargs)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 1595, in _console_raw_callback
+    self._backend.interface.publish_output_raw(name, data)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/interface/interface.py", line 802, in publish_output_raw
+    self._publish_output_raw(o)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/interface/interface_shared.py", line 37, in _publish_output_raw
+    self._publish(rec)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/interface/interface_sock.py", line 43, in _publish
+    self._asyncer.run(lambda: self._client.publish(request))
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 136, in run
+    return future.result()
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 219, in _wrap
+    return await fn()
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 38, in publish
+    await self._send_server_request(request)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/lib/service/service_client.py", line 64, in _send_server_request
+    await self._writer.drain()
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/asyncio/streams.py", line 359, in drain
+    raise exc
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/asyncio/selector_events.py", line 924, in write
+    n = self._sock.send(data)
+BrokenPipeError: [Errno 32] Broken pipe
+2025-09-30 09:07:13,538 INFO    MainThread:8850 [wandb_init.py:_post_run_cell_hook():594] [no run ID] resuming backend
+2025-09-30 09:07:13,550 ERROR   wandb-AsyncioManager-main:8850 [redirect.py:_on_write():664] [all runs] error in stderr callback
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/lib/redirect.py", line 662, in _on_write
+    cb(written_data)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 2433, in <lambda>
+    lambda data: self._console_raw_callback("stderr", data),
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 399, in wrapper
+    return func(self, *args, **kwargs)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 457, in wrapper_fn
+    return func(self, *args, **kwargs)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 1595, in _console_raw_callback
+    self._backend.interface.publish_output_raw(name, data)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/interface/interface.py", line 802, in publish_output_raw
+    self._publish_output_raw(o)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/interface/interface_shared.py", line 37, in _publish_output_raw
+    self._publish(rec)
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/interface/interface_sock.py", line 43, in _publish
+    self._asyncer.run(lambda: self._client.publish(request))
+  File "/opt/anaconda3/envs/tesi/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 131, in run
+    raise ValueError("Cannot use run() inside async loop.")
+ValueError: Cannot use run() inside async loop.

@@ -1,0 +1,37 @@
+{
+  "os": "macOS-15.3.1-arm64-arm-64bit",
+  "python": "CPython 3.10.18",
+  "startedAt": "2025-09-30T06:40:49.956739Z",
+  "program": "/Users/rossellaborra/Documents/TESI/SCRIPT_MODELLO_BORRA/Tesi-Borra/DaVinciModel.ipynb",
+  "codePath": "DaVinciModel.ipynb",
+  "codePathLocal": "DaVinciModel.ipynb",
+  "git": {
+    "remote": "git@github.com:rossbina/Tesi-Borra.git",
+    "commit": "39c412a0e946733184b6b7442820e67174be5295"
+  },
+  "email": "rossella.borra@edu.unito.it",
+  "root": "/Users/rossellaborra/Documents/TESI/SCRIPT_MODELLO_BORRA/Tesi-Borra",
+  "host": "MacBook-Air-di-Rossella.local",
+  "executable": "/opt/anaconda3/envs/tesi/bin/python",
+  "cpu_count": 8,
+  "cpu_count_logical": 8,
+  "disk": {
+    "/": {
+      "total": "494384795648",
+      "used": "474224029696"
+    }
+  },
+  "memory": {
+    "total": "8589934592"
+  },
+  "apple": {
+    "name": "Apple M1",
+    "ecpuCores": 4,
+    "pcpuCores": 4,
+    "gpuCores": 8,
+    "memoryGb": 8,
+    "swapTotalBytes": "8589934592",
+    "ramTotalBytes": "8589934592"
+  },
+  "writerId": "lcyh9yyionda02rxgb38v5b3ifq3m23s"
+}
